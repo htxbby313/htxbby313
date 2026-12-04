@@ -22,7 +22,7 @@ I’m **Tay** — a Houston-based software engineer, product builder, and founde
 
 My sweet spot is where **design meets engineering**: taking a big idea from first sketch to thoughtful interface to the systems that make it real. I move across product, frontend, backend, data, and deployment—and yes, I believe the details deserve to be pretty *and* purposeful.
 
-**Currently building** &nbsp; ✦ &nbsp; [Hunter’s Cache](https://hunterscacheusa.com/) — a nationwide hunting gear marketplace with a point of view.
+**Live platforms** &nbsp; ✦ &nbsp; [Whisk](https://whisk.travel/) (AI travel concierge) &nbsp;·&nbsp; [Hunter’s Cache](https://hunterscacheusa.com/) (nationwide outdoor marketplace)
 
 <br/>
 
@@ -31,48 +31,50 @@ My sweet spot is where **design meets engineering**: taking a big idea from firs
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 &nbsp; Prop Pulse</h3>
-      <p><i>Property operations · Product architecture</i></p>
-      <p>A property-management operations prototype with company-scoped workspaces, secure sessions, and careful controls around tenant portals and outside services.</p>
-      <p><code>JavaScript</code> &nbsp; <code>Node.js</code> &nbsp; <code>React</code> &nbsp; <code>SQLite</code></p>
-      <p><a href="https://github.com/htxbby313/PropelAI">View pinned project →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 &nbsp; Hunter’s Cache</h3>
-      <p><i>Nationwide marketplace · Product design · Full-stack engineering</i></p>
-      <p>A hunting gear resale marketplace shaped around game, season, terrain, and region, with seller profiles, messaging, operations tools, and carefully gated checkout.</p>
-      <p><code>React</code> &nbsp; <code>Vite</code> &nbsp; <code>Node.js</code> &nbsp; <code>Express</code> &nbsp; <code>PostgreSQL</code> &nbsp; <code>Netlify</code></p>
-      <p><a href="https://github.com/htxbby313/hunters-cache">Source</a> &nbsp;·&nbsp; <a href="https://hunterscacheusa.com/">Live experience</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 &nbsp; Whisk</h3>
-      <p><i>Travel planning · Local discovery · AI-assisted recommendations</i></p>
-      <p>A trip-planning experience for finding the character of a place, saving discoveries, and building itineraries with map, search, and AI-assisted recommendations.</p>
+      <h3>01 &nbsp; Whisk &nbsp; 🟢</h3>
+      <p><i>Shipped &amp; live · Travel concierge · Google Gemini</i></p>
+      <p>A next-generation travel route and field guide platform with stamina-curved itineraries, rainy-day swaps, Google Maps grounding, and boarding-pass exports.</p>
       <p><code>React</code> &nbsp; <code>TypeScript</code> &nbsp; <code>Firebase</code> &nbsp; <code>Google Maps</code> &nbsp; <code>Gemini</code></p>
-      <p><a href="https://github.com/htxbby313/Whisk-1-">View project →</a></p>
+      <p><a href="https://github.com/htxbby313/Whisk-1-">Source →</a> &nbsp;·&nbsp; <a href="https://whisk.travel/">Live platform →</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>04 &nbsp; Deal Scout</h3>
-      <p><i>Real estate · Decision support · Private project</i></p>
-      <p>A private acquisitions workspace connecting property research, evidence-based underwriting, seller and buyer relationships, and review-led transaction workflows.</p>
-      <p><code>Next.js</code> &nbsp; <code>TypeScript</code> &nbsp; <code>PostgreSQL</code> &nbsp; <code>Prisma</code></p>
-      <p><i>Private repository · available to discuss</i></p>
+      <h3>02 &nbsp; Hunter’s Cache &nbsp; 🟢</h3>
+      <p><i>Shipped &amp; live · Nationwide marketplace · Regulated commerce</i></p>
+      <p>A hunting gear resale marketplace organized around game, season, terrain, and region with GunTab escrow rails, ATF FFL dealer verification, and audit logging.</p>
+      <p><code>React</code> &nbsp; <code>Vite</code> &nbsp; <code>Node.js</code> &nbsp; <code>Express</code> &nbsp; <code>PostgreSQL</code> &nbsp; <code>Netlify</code></p>
+      <p><a href="https://github.com/htxbby313/hunters-cache">Source →</a> &nbsp;·&nbsp; <a href="https://hunterscacheusa.com/">Live platform →</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>05 &nbsp; MarketBound</h3>
-      <p><i>Global mobility · Cross-border expansion · Planning</i></p>
-      <p>A planning toolkit for U.S. companies exploring international growth, with a readiness assessment, cost planning, country profiles, and structured expansion playbooks.</p>
-      <p><code>Python</code> &nbsp; <code>HTML</code> &nbsp; <code>Tailwind CSS</code></p>
-      <p><a href="https://github.com/htxbby313/marketbound">View project →</a></p>
+      <h3>03 &nbsp; MarketBound &nbsp; 🟢</h3>
+      <p><i>Live site · Cross-border expansion PMO · Private repo</i></p>
+      <p>An executive global mobility and readiness platform for U.S. companies expanding abroad, featuring a 22-economy assessment model, RFP procurement, and governance tooling.</p>
+      <p><code>Python</code> &nbsp; <code>HTML</code> &nbsp; <code>Tailwind CSS v4</code> &nbsp; <code>Supabase</code></p>
+      <p><a href="https://marketbound.net/">Live site →</a> &nbsp;·&nbsp; <i>Private repository</i></p>
     </td>
     <td width="50%" valign="top">
-      <h3>At a glance</h3>
-      <p>Across these projects, I bring product thinking, interface design, and the systems behind the experience into the same build.</p>
-      <p><i>Selected work · Updated November 2026</i></p>
+      <h3>04 &nbsp; Deal Scout AI &nbsp; 🟢</h3>
+      <p><i>Deployed on Vercel · Real estate acquisitions · Private repo</i></p>
+      <p>An owner-operated Texas acquisitions workspace connecting CAD/MLS research, Deal Box underwriting, seller CRM, buyer matching, and review-gated contract prep.</p>
+      <p><code>Next.js</code> &nbsp; <code>TypeScript</code> &nbsp; <code>PostgreSQL</code> &nbsp; <code>Prisma</code> &nbsp; <code>Vercel</code></p>
+      <p><a href="https://deal-scout-ai-tltx.vercel.app/">Live deployment →</a> &nbsp;·&nbsp; <i>Private repository</i></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>05 &nbsp; PropelAI · Prop Pulse &nbsp; 🚀</h3>
+      <p><i>Revamped workspace · Property operations · AI triage</i></p>
+      <p>An AI-assisted property-management operations desk featuring an interactive voice triage simulator, company-scoped sessions, emergency rules, and AppFolio/CRM gates.</p>
+      <p><code>React 19</code> &nbsp; <code>Vite 8</code> &nbsp; <code>Express 5</code> &nbsp; <code>SQLite</code> &nbsp; <code>Tailwind CSS</code></p>
+      <p><a href="https://github.com/htxbby313/PropelAI">View project →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>06 &nbsp; Tea Pot Transcription Bot</h3>
+      <p><i>Discord voice bot · Dual STT · Transparency-first</i></p>
+      <p>A real-time stenographer-grade Discord voice channel transcription bot with audible consent chimes, Whisper &amp; Deepgram Nova-2 adapters, and per-session threads.</p>
+      <p><code>Python</code> &nbsp; <code>Discord API</code> &nbsp; <code>Whisper</code> &nbsp; <code>Deepgram</code> &nbsp; <code>Docker</code></p>
+      <p><a href="https://github.com/htxbby313/tea-pot-transcription-bot">View project →</a></p>
     </td>
   </tr>
 </table>
