@@ -51,14 +51,14 @@ My sweet spot is where **design meets engineering**: taking a big idea from firs
       <p><i>Live site · Cross-border expansion PMO · Private repo</i></p>
       <p>An executive global mobility and readiness platform for U.S. companies expanding abroad, featuring a 22-economy assessment model, RFP procurement, and governance tooling.</p>
       <p><code>Python</code> &nbsp; <code>HTML</code> &nbsp; <code>Tailwind CSS v4</code> &nbsp; <code>Supabase</code></p>
-      <p><a href="https://marketbound.net/">Live site →</a> &nbsp;·&nbsp; <i>Private repository</i></p>
+      <p><a href="https://marketbound.net/">Live site →</a> &nbsp;·&nbsp; <a href="https://marketbound-mu.vercel.app/assessment">Readiness Calculator →</a> &nbsp;·&nbsp; <i>Private repository</i></p>
     </td>
     <td width="50%" valign="top">
       <h3>04 &nbsp; Deal Scout AI &nbsp; 🟢</h3>
       <p><i>Deployed on Vercel · Real estate acquisitions · Private repo</i></p>
       <p>An owner-operated Texas acquisitions workspace connecting CAD/MLS research, Deal Box underwriting, seller CRM, buyer matching, and review-gated contract prep.</p>
       <p><code>Next.js</code> &nbsp; <code>TypeScript</code> &nbsp; <code>PostgreSQL</code> &nbsp; <code>Prisma</code> &nbsp; <code>Vercel</code></p>
-      <p><a href="https://deal-scout-ai-tltx.vercel.app/">Live deployment →</a> &nbsp;·&nbsp; <i>Private repository</i></p>
+      <p><a href="https://dealscout.colemanholdingsllc.com/">Live deployment →</a> &nbsp;·&nbsp; <i>Private repository</i></p>
     </td>
   </tr>
   <tr>
